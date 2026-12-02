@@ -1,0 +1,33 @@
+{
+  "name": "logo-intro-animator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prep": "node scripts/prepare_logo.mjs",
+    "analyze": "node scripts/analyze_logo.mjs",
+    "render": "node scripts/render.mjs",
+    "preview": "node scripts/render.mjs --preview",
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/paths": "^4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548",
+    "svgson": "^5.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  },
+  "description": "Agent skill + scripts that turn a logo into a motion-graphic video intro (Remotion).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

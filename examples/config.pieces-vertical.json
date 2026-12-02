@@ -1,0 +1,9 @@
+{
+  "preset": "PieceByPiece",
+  "logo": "demo-logo.svg",
+  "aspect": "9:16",
+  "durationInSeconds": 4,
+  "background": { "type": "solid", "color": "#111111" },
+  "logoScale": 0.7,
+  "seed": 3
+}
