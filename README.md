@@ -58,6 +58,23 @@ untuk intro Reels"*. You can also run the scripts yourself.
 
 Each preview uses the background that suits the logo best. The SHUKIRO logo is dark and red, so it sits on light paper; `Spotlight`, `NeonSign` and `ParticleAssemble` need a dark background, where the dark parts are recolored to cream.
 
+## Vertical and other aspect ratios
+
+Every preset also works in **vertical 9:16** (Reels, TikTok, Shorts), plus square 1:1 and 4:5 for feeds. The layout adapts to the frame, so the logo is re-framed rather than just cropped. The gallery above is 16:9; below is the same logo in 9:16.
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/previews/vertical-MaskReveal.gif" alt="MaskReveal 9:16" width="200"><br><sub><code>MaskReveal</code></sub></td>
+    <td align="center"><img src="assets/previews/vertical-PieceByPiece.gif" alt="PieceByPiece 9:16" width="200"><br><sub><code>PieceByPiece</code></sub></td>
+    <td align="center"><img src="assets/previews/vertical-DropBounce.gif" alt="DropBounce 9:16" width="200"><br><sub><code>DropBounce</code></sub></td>
+  </tr>
+</table>
+
+```bash
+node scripts/render.mjs --preset MaskReveal --aspect 9:16
+```
+Options: `16:9` (default), `9:16`, `1:1`, `4:5`, `4k`. Or set `"aspect"` in a config file.
+
 ## Requirements
 - Node.js 18+
 - Chrome/Chromium. Remotion downloads one automatically. If you are offline, set

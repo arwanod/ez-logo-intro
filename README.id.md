@@ -58,6 +58,23 @@ Bahasa Indonesia atau Inggris, misalnya *"bikin animasi logo untuk intro Reels"*
 
 Tiap pratinjau memakai latar yang paling cocok untuk logonya. Logo SHUKIRO gelap dan merah, jadi paling bagus di latar terang; `Spotlight`, `NeonSign` dan `ParticleAssemble` butuh latar gelap, jadi bagian gelap logo diganti warna krem.
 
+## Vertikal dan rasio lain
+
+Semua preset juga bisa dibuat **vertikal 9:16** (Reels, TikTok, Shorts), serta persegi 1:1 dan 4:5 untuk feed. Tata letaknya menyesuaikan bingkai, jadi logo ditata ulang, bukan sekadar dipotong. Galeri di atas berformat 16:9; di bawah ini logo yang sama dalam 9:16.
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/previews/vertical-MaskReveal.gif" alt="MaskReveal 9:16" width="200"><br><sub><code>MaskReveal</code></sub></td>
+    <td align="center"><img src="assets/previews/vertical-PieceByPiece.gif" alt="PieceByPiece 9:16" width="200"><br><sub><code>PieceByPiece</code></sub></td>
+    <td align="center"><img src="assets/previews/vertical-DropBounce.gif" alt="DropBounce 9:16" width="200"><br><sub><code>DropBounce</code></sub></td>
+  </tr>
+</table>
+
+```bash
+node scripts/render.mjs --preset MaskReveal --aspect 9:16
+```
+Pilihan: `16:9` (bawaan), `9:16`, `1:1`, `4:5`, `4k`. Atau isi `"aspect"` di file konfigurasi.
+
 ## Kebutuhan
 - Node.js 18+
 - Chrome/Chromium. Remotion mengunduhnya otomatis. Kalau offline, isi
