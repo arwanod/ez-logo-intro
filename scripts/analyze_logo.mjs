@@ -7,10 +7,11 @@ import { svgToManifest, contrast, luminance } from './lib/svg.mjs';
 import { detectLang, t } from './lib/i18n.mjs';
 
 // near-neutral = low saturation (greys, black, charcoal) — brand colors like red stay untouched
-const isNeutral = (hex) => {
+const saturation = (hex) => {
   const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
-  return Math.max(r, g, b) - Math.min(r, g, b) < 0.15;
+  return Math.max(r, g, b) - Math.min(r, g, b);
 };
+const isNeutral = (hex) => saturation(hex) < 0.15;
 
 export function recommend(m, bg) {
   const darkShare = m.colors.filter((c) => c.luminance < 0.18).reduce((a, c) => a + c.share, 0);
@@ -28,6 +29,9 @@ export function recommend(m, bg) {
     StrokeDraw: 0.7 + (thinRatio < 0.01 ? 0.2 : 0) + (n > 250 ? -0.2 : 0),
     MaskReveal: 0.75 + (n < 3 ? 0.2 : 0) + (m.layout.clusters.length > 1 ? 0.05 : 0),
     PieceByPiece: n < 3 ? 0.2 : 0.6 + (hasIcon ? 0.15 : 0) + (n >= 6 && n <= 120 ? 0.15 : -0.1),
+    Glitch: 0.6 + (m.colors.some((c) => c.share > 0.1 && saturation(c.hex) > 0.5) ? 0.1 : 0) + (n > 150 ? -0.2 : 0),
+    ParticleAssemble: 0.55 + (n <= 150 ? 0.1 : -0.15) + (background.mode === 'dark' ? 0.1 : 0),
+    SliceReveal: 0.7 + (m.layout.clusters.length > 1 ? 0.1 : 0) + (n > 250 ? -0.1 : 0),
   };
   const presets = Object.entries(fit).map(([k, v]) => ({ preset: k, score: +Math.min(1, v).toFixed(2) })).sort((a, b) => b.score - a.score);
 

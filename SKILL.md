@@ -1,6 +1,6 @@
 ---
 name: ez-logo-intro
-description: Turns a logo (SVG, or PNG/JPG via tracing) into a 3–8 second motion-graphic intro video (MP4, WebM, GIF, or transparent MOV) using Remotion, with presets StrokeDraw, MaskReveal and PieceByPiece. Use when the user asks for a logo animation, logo reveal, animated logo, video intro/opener/outro, or bumper. Also triggers in Indonesian — "animasi logo", "logo bergerak", "intro video", "opening video", "bikin logo jadi video", "motion graphic logo". Works in Indonesian and English.
+description: Turns a logo (SVG, or PNG/JPG via tracing) into a 3–8 second motion-graphic intro video (MP4, WebM, GIF, or transparent MOV) using Remotion, with six presets: StrokeDraw, MaskReveal, PieceByPiece, Glitch, ParticleAssemble and SliceReveal. Use when the user asks for a logo animation, logo reveal, animated logo, video intro/opener/outro, or bumper. Also triggers in Indonesian — "animasi logo", "logo bergerak", "intro video", "opening video", "bikin logo jadi video", "motion graphic logo". Works in Indonesian and English.
 ---
 
 # EZ Logo Intro

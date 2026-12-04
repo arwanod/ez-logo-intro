@@ -12,6 +12,9 @@ group they go left to right, and icon pieces go largest first. The order comes f
 |---|---|---|---|---|---|
 | **StrokeDraw** | Outlines draw themselves in the accent color, then the fill blooms in and the outline dissolves | elegant, crafted, handmade, calm | elegan, artistik, handmade, tenang, mewah | script/serif wordmarks, line icons, ornaments, beauty, wedding, coffee, craft | 250+ pieces (gets noisy) |
 | **MaskReveal** | Icon opens through a circular iris while rotating into place. An accent line sweeps under each text line and the letters rise from behind it. Tagline slides in letter by letter | premium, corporate, confident, clean | premium, korporat, profesional, bersih, rapi | icon + wordmark lockups, finance, real estate, agencies, any "safe" choice | — (works for almost everything) |
+| **Glitch** | Pieces flicker on, the picture tears into shifted slices with a cyan/magenta RGB split, then stabilizes. One last short burst before the light sweep | techy, edgy, digital | teknologi, edgy, digital | gaming, streaming, tech, music, streetwear, esports | restaurants, weddings, kids, anything gentle or formal |
+| **ParticleAssemble** | Dots swirl in from around the logo, settle on every outline, then the solid fill fades in and the dots melt away | futuristic, magical, dreamy | futuristik, magis, impian | tech, AI, beauty/luxury with a dark background, event reveals | very busy logos (dots become noise); light backgrounds with pale logos |
+| **SliceReveal** | Logo is cut into 6–10 horizontal strips that slide in from alternating sides and lock into one clean logo | modern, bold, editorial | modern, tegas, editorial | agencies, fashion, media, sport, lockups with a wide wordmark | very thin or delicate script logos (strips cut through hairlines) |
 | **PieceByPiece** | Every separate shape flies in, spinning, and snaps together with a springy overshoot and a small "thump" | energetic, playful, bold, techy | energik, ceria, seru, dinamis, gaming | logos with 4–120 separate shapes, kids, sports, gaming, events, YouTube | single-shape logos; very formal brands |
 
 ## Choosing quickly
@@ -25,6 +28,6 @@ group they go left to right, and icon pieces go largest first. The order comes f
   very light logos.
 - `accent` (StrokeDraw line color, MaskReveal ring and underline): defaults to the logo's
   most saturated color.
-- `seed` (PieceByPiece): changes the fly-in directions; try 2–3 seeds if the motion feels
+- `seed` (PieceByPiece, Glitch, ParticleAssemble): changes the random motion; try 2–3 seeds if it feels
   clumsy.
 - `speed` (all): 0.7–1.4 is the useful range.

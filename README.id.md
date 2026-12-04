@@ -18,6 +18,9 @@ Bahasa Indonesia atau Inggris, misalnya *"bikin animasi logo untuk intro Reels"*
 | `StrokeDraw` | garis tepi tergambar, lalu terisi warna | elegan, artistik |
 | `MaskReveal` | ikon terbuka lewat lingkaran, huruf naik dari balik garis, kilau cahaya | premium, korporat |
 | `PieceByPiece` | potongan terbang masuk sambil berputar, lalu menyatu | energik, ceria |
+| `Glitch` | berkedip, terpotong-potong dan RGB split, lalu stabil | teknologi, gaming, streetwear |
+| `ParticleAssemble` | titik-titik berputar masuk, menempel di garis tepi, lalu terisi warna | futuristik, magis |
+| `SliceReveal` | logo terpotong jadi strip yang meluncur dari sisi bergantian | modern, tegas, editorial |
 
 ## Kebutuhan
 - Node.js 18+

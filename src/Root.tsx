@@ -4,10 +4,13 @@ import type { IntroProps, Manifest } from './lib/types';
 import { StrokeDraw } from './presets/StrokeDraw';
 import { MaskReveal } from './presets/MaskReveal';
 import { PieceByPiece } from './presets/PieceByPiece';
+import { Glitch } from './presets/Glitch';
+import { ParticleAssemble } from './presets/ParticleAssemble';
+import { SliceReveal } from './presets/SliceReveal';
 // Written by scripts/prepare_logo.mjs — the logo you prepared last (Studio preview).
 import currentLogo from './generated/current-logo.json';
 
-export const PRESETS = { StrokeDraw, MaskReveal, PieceByPiece } as const;
+export const PRESETS = { StrokeDraw, MaskReveal, PieceByPiece, Glitch, ParticleAssemble, SliceReveal } as const;
 
 const defaults: IntroProps = {
   logo: currentLogo as unknown as Manifest,

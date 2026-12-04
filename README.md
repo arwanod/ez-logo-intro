@@ -18,6 +18,9 @@ untuk intro Reels"*. You can also run the scripts yourself.
 | `StrokeDraw` | outlines draw themselves, then fill with color | elegant, crafted |
 | `MaskReveal` | icon opens through an iris, letters rise from behind a line, light sweep | premium, corporate |
 | `PieceByPiece` | shapes fly in, spinning, and snap together | energetic, playful |
+| `Glitch` | flicker, torn slices and RGB split, then it stabilizes | techy, gaming, streetwear |
+| `ParticleAssemble` | dots swirl in, settle on the outline, then the fill appears | futuristic, magical |
+| `SliceReveal` | logo cut into strips sliding in from alternating sides | modern, bold, editorial |
 
 ## Requirements
 - Node.js 18+
