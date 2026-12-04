@@ -10,6 +10,15 @@
 <p align="center"><a href="README.md">English</a> · <b>Bahasa Indonesia</b></p>
 
 <p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <a href="https://remotion.dev"><img src="https://img.shields.io/badge/made%20with-Remotion-0B84F3" alt="Made with Remotion"></a>
+  <img src="https://img.shields.io/badge/Agent-Skill-8A5CF6" alt="Agent Skill">
+  <img src="https://img.shields.io/badge/presets-10-e11d48" alt="10 presets">
+  <img src="https://img.shields.io/badge/lang-ID%20%7C%20EN-16a34a" alt="Languages: Indonesian and English">
+  <a href="https://github.com/arwanod/ez-logo-intro/stargazers"><img src="https://img.shields.io/github/stars/arwanod/ez-logo-intro?style=flat" alt="GitHub stars"></a>
+</p>
+
+<p align="center">
   <img src="assets/previews/hero.gif" alt="EZ Logo Intro demo: the SHUKIRO logo animated with the MaskReveal preset" width="720">
 </p>
 
