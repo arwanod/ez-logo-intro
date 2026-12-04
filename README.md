@@ -103,6 +103,18 @@ For full control, use a config file (see `examples/` and `references/config.md`)
 ```bash
 node scripts/render.mjs --config examples/config.mask-dark.json
 ```
+Ready-made configs in `examples/` (each uses the SHUKIRO logo; swap `"logo"` for yours):
+
+| File | Shows |
+|---|---|
+| `config.stroke.json` | Solid light background |
+| `config.mask-dark.json` | Dark background with `recolor` |
+| `config.radial.json` | Radial gradient background with fade-out |
+| `config.tagline.json` | Extra tagline line under the logo |
+| `config.transparent.json` | Transparent MOV (ProRes 4444) for video editors |
+| `config.pieces-vertical.json` | Vertical 9:16 |
+| `config.neon.json` | Neon sign on dark |
+
 Live preview while you edit: `npm run studio`.
 
 ## Using it as a skill

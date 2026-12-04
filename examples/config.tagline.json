@@ -1,0 +1,8 @@
+{
+  "preset": "StrokeDraw",
+  "logo": "shukiro.svg",
+  "durationInSeconds": 5,
+  "background": { "type": "solid", "color": "#F3EEE6" },
+  "tagline": { "text": "Fresh from Tokyo", "color": "#231f20", "letterSpacing": 0.3 },
+  "logoScale": 0.55
+}

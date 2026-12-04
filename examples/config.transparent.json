@@ -1,0 +1,8 @@
+{
+  "preset": "DropBounce",
+  "logo": "shukiro.svg",
+  "durationInSeconds": 4,
+  "background": { "type": "transparent" },
+  "shine": false,
+  "output": { "format": "mov", "transparent": true }
+}

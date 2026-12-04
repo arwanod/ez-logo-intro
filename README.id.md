@@ -103,6 +103,18 @@ Untuk kontrol penuh, pakai file config (lihat `examples/` dan `references/config
 ```bash
 node scripts/render.mjs --config examples/config.mask-dark.json --lang id
 ```
+Config siap pakai di `examples/` (semuanya memakai logo SHUKIRO; ganti `"logo"` dengan logomu):
+
+| File | Menunjukkan |
+|---|---|
+| `config.stroke.json` | Latar solid terang |
+| `config.mask-dark.json` | Latar gelap dengan `recolor` |
+| `config.radial.json` | Latar gradien radial dengan fade-out |
+| `config.tagline.json` | Baris tagline di bawah logo |
+| `config.transparent.json` | MOV transparan (ProRes 4444) untuk editor video |
+| `config.pieces-vertical.json` | Vertikal 9:16 |
+| `config.neon.json` | Papan neon di latar gelap |
+
 Pratinjau langsung sambil mengedit: `npm run studio`.
 
 Bahasa pesan script mengikuti `--lang id|en`, variabel `LOGO_INTRO_LANG`, atau bahasa
