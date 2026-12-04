@@ -23,6 +23,8 @@ Bahasa Indonesia atau Inggris, misalnya *"bikin animasi logo untuk intro Reels"*
 | `SliceReveal` | logo terpotong jadi strip yang meluncur dari sisi bergantian | modern, tegas, editorial |
 | `Spotlight` | lampu sorot menyapu logo yang gelap, lalu lampu menyala penuh | sinematik, premium |
 | `DropBounce` | potongan jatuh, penyet sedikit, lalu memantul sampai diam | ceria, ramah |
+| `NeonSign` | garis tepi menyala seperti neon dengan kedipan dan cahaya | retro, nightlife |
+| `InkBleed` | tetesan tinta menyebar dengan tepi bergelombang membentuk tiap bentuk | organik, handmade |
 
 ## Kebutuhan
 - Node.js 18+

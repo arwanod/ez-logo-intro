@@ -71,6 +71,8 @@ const M = {
       SliceReveal: 'logo cut into strips that slide in from alternating sides — modern, bold, editorial',
       Spotlight: 'a searchlight sweeps over the logo and reveals it, then the lights come up — cinematic, premium, best on dark',
       DropBounce: 'pieces drop in, squash and bounce to rest — playful, friendly, food/kids/community',
+      NeonSign: 'outlines ignite like neon tubes with a flicker and glow — retro, nightlife, best on dark',
+      InkBleed: 'ink blots spread out with ragged edges to form each shape — organic, handmade, best on light/paper',
     },
     id: {
       StrokeDraw: 'garis tepi tergambar lalu terisi warna — elegan, cocok untuk hampir semua logo',
@@ -81,6 +83,8 @@ const M = {
       SliceReveal: 'logo terpotong jadi strip yang meluncur dari sisi bergantian — modern, tegas, editorial',
       Spotlight: 'lampu sorot menyapu dan menyingkap logo, lalu lampu menyala penuh — sinematik, premium, paling bagus di latar gelap',
       DropBounce: 'potongan jatuh, penyet sedikit, lalu memantul sampai diam — ceria, ramah, cocok untuk makanan/anak/komunitas',
+      NeonSign: 'garis tepi menyala seperti lampu neon dengan kedipan dan cahaya — retro, nightlife, paling bagus di latar gelap',
+      InkBleed: 'tetesan tinta menyebar dengan tepi bergelombang membentuk tiap bentuk — organik, handmade, paling bagus di latar terang/kertas',
     },
   },
   rendering: { en: 'Rendering', id: 'Me-render' },

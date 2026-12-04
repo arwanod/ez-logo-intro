@@ -23,6 +23,8 @@ untuk intro Reels"*. You can also run the scripts yourself.
 | `SliceReveal` | logo cut into strips sliding in from alternating sides | modern, bold, editorial |
 | `Spotlight` | a searchlight sweeps over the dark logo, then the lights come up | cinematic, premium |
 | `DropBounce` | pieces drop in, squash and bounce to rest | playful, friendly |
+| `NeonSign` | outlines ignite like neon tubes with flicker and glow | retro, nightlife |
+| `InkBleed` | ink blots spread with ragged edges to form each shape | organic, handmade |
 
 ## Requirements
 - Node.js 18+

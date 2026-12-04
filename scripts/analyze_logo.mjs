@@ -32,6 +32,8 @@ export function recommend(m, bg) {
     Glitch: 0.6 + (m.colors.some((c) => c.share > 0.1 && saturation(c.hex) > 0.5) ? 0.1 : 0) + (n > 150 ? -0.2 : 0),
     ParticleAssemble: 0.55 + (n <= 150 ? 0.1 : -0.15) + (background.mode === 'dark' ? 0.1 : 0),
     Spotlight: 0.6 + (n <= 200 ? 0.1 : -0.1) + (background.mode === 'dark' ? 0.15 : 0),
+    NeonSign: 0.55 + (n <= 120 ? 0.1 : -0.15) + (background.mode === 'dark' ? 0.15 : -0.05),
+    InkBleed: 0.55 + (n <= 150 ? 0.1 : -0.1) + (background.mode === 'light' ? 0.15 : 0),
     DropBounce: n < 3 ? 0.2 : 0.55 + (n >= 4 && n <= 100 ? 0.15 : -0.1) + (m.layout.clusters.length > 1 ? 0.05 : 0),
     SliceReveal: 0.7 + (m.layout.clusters.length > 1 ? 0.1 : 0) + (n > 250 ? -0.1 : 0),
   };
