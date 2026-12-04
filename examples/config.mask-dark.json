@@ -1,8 +1,9 @@
 {
   "preset": "MaskReveal",
-  "logo": "demo-logo.svg",
+  "logo": "shukiro.svg",
   "aspect": "16:9",
   "durationInSeconds": 5,
-  "background": { "type": "radial", "color": "#0f1216", "color2": "#232a33" },
-  "tagline": { "text": "SUNRISE COAST", "letterSpacing": 0.35 }
+  "background": { "type": "radial", "color": "#121012", "color2": "#2b2427" },
+  "recolor": { "#231f20": "#f6f2ea", "#000000": "#f6f2ea" },
+  "logoScale": 0.7
 }

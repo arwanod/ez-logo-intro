@@ -115,18 +115,32 @@ const codecOpts = {
   gif: { codec: 'gif', everyNthFrame: 2 },
 }[format];
 
+// GIF: render a clean MP4 first, then build an optimized palette with ffmpeg (far better
+// quality and smaller files than Remotion's built-in GIF). Falls back if ffmpeg is missing.
+const hasFfmpeg = (() => { try { execSync('ffmpeg -version', { stdio: 'ignore' }); return true; } catch { return false; } })();
+const viaFfmpegGif = format === 'gif' && hasFfmpeg;
+const gifFps = Number(opt('--gif-fps', cfg.output?.gifFps ?? 15));
+const gifWidth = Number(opt('--gif-width', cfg.output?.gifWidth ?? 720));
+const renderTarget = viaFfmpegGif ? outFile.replace(/\.gif$/i, '') + '.tmp.mp4' : outFile;
+const renderCodec = viaFfmpegGif ? { codec: 'h264', crf: 14, pixelFormat: 'yuv420p' } : codecOpts;
+
 console.log(`${t(lang, 'rendering')} ${preset} → ${path.relative(process.cwd(), outFile)} (${width}×${height}, ${props.durationInSeconds}s, ${format}${transparent ? ', alpha' : ''})`);
 let last = -1;
 await renderMedia({
   serveUrl,
   composition,
   inputProps: props,
-  outputLocation: outFile,
+  outputLocation: renderTarget,
   browserExecutable,
-  ...codecOpts,
+  ...renderCodec,
   onProgress: ({ progress }) => {
     const p = Math.floor(progress * 10);
     if (p !== last) { last = p; process.stdout.write(`${p * 10}% `); }
   },
 });
+if (viaFfmpegGif) {
+  const vf = `fps=${gifFps},scale=${gifWidth}:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=sierra2_4a:diff_mode=rectangle`;
+  execSync(`ffmpeg -y -loglevel error -i "${renderTarget}" -vf "${vf}" -loop 0 "${outFile}"`);
+  fs.unlinkSync(renderTarget);
+}
 console.log(`\n${t(lang, 'done')}: ${outFile}`);

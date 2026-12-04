@@ -21,7 +21,7 @@ Paths in a config are relative to the config file. CLI flags override config val
 | `tagline` | `{text, font?, color?, size?, letterSpacing?}` | — | Extra line under the logo. `font` = file inside `public/` (.otf/.ttf/.woff2) |
 | `audio` | file inside `public/` | — | Music or SFX; the user must own the rights |
 | `fadeOut` | boolean | `false` | Fades to the background in the last 0.5 s |
-| `output.format` | `mp4` \| `webm` \| `mov` \| `gif` | `mp4` | CLI `--format` |
+| `output.format` | `mp4` \| `webm` \| `mov` \| `gif` | `mp4` | CLI `--format`. GIF is optimized with ffmpeg when installed; tune with `output.gifFps` (15) and `output.gifWidth` (720), or `--gif-fps` / `--gif-width` |
 | `output.transparent` | boolean | `false` | MOV (ProRes 4444) or WebM with alpha. CLI `--transparent` |
 | `output.file` | path | `out/<name>-<preset>.<ext>` | CLI `--out` |
 

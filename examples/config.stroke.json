@@ -1,8 +1,8 @@
 {
   "preset": "StrokeDraw",
-  "logo": "demo-logo.svg",
+  "logo": "shukiro.svg",
   "aspect": "16:9",
   "durationInSeconds": 5,
-  "background": { "type": "radial", "color": "#F3EDE3", "color2": "#FFFDF8" },
-  "logoScale": 0.55
+  "background": { "type": "solid", "color": "#F3EEE6" },
+  "logoScale": 0.7
 }

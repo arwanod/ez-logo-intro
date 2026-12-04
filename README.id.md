@@ -1,6 +1,17 @@
-# EZ Logo Intro
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="SHUKIRO logo, the EZ Logo Intro project logo" width="200">
+  </picture>
+</p>
 
-[English](README.md) · **Bahasa Indonesia**
+<h1 align="center">EZ Logo Intro</h1>
+
+<p align="center"><a href="README.md">English</a> · <b>Bahasa Indonesia</b></p>
+
+<p align="center">
+  <img src="assets/previews/hero.gif" alt="EZ Logo Intro demo: the SHUKIRO logo animated with the MaskReveal preset" width="720">
+</p>
 
 Agent Skill dan script Node untuk mengubah logo menjadi motion graphic pendek sebagai intro
 video. Hasilnya bisa MP4, WebM, GIF, atau MOV berlatar transparan. Mesinnya
@@ -13,18 +24,30 @@ Bahasa Indonesia atau Inggris, misalnya *"bikin animasi logo untuk intro Reels"*
 
 ## Preset
 
-| Preset | Gerakan | Kesan |
-|---|---|---|
-| `StrokeDraw` | garis tepi tergambar, lalu terisi warna | elegan, artistik |
-| `MaskReveal` | ikon terbuka lewat lingkaran, huruf naik dari balik garis, kilau cahaya | premium, korporat |
-| `PieceByPiece` | potongan terbang masuk sambil berputar, lalu menyatu | energik, ceria |
-| `Glitch` | berkedip, terpotong-potong dan RGB split, lalu stabil | teknologi, gaming, streetwear |
-| `ParticleAssemble` | titik-titik berputar masuk, menempel di garis tepi, lalu terisi warna | futuristik, magis |
-| `SliceReveal` | logo terpotong jadi strip yang meluncur dari sisi bergantian | modern, tegas, editorial |
-| `Spotlight` | lampu sorot menyapu logo yang gelap, lalu lampu menyala penuh | sinematik, premium |
-| `DropBounce` | potongan jatuh, penyet sedikit, lalu memantul sampai diam | ceria, ramah |
-| `NeonSign` | garis tepi menyala seperti neon dengan kedipan dan cahaya | retro, nightlife |
-| `InkBleed` | tetesan tinta menyebar dengan tepi bergelombang membentuk tiap bentuk | organik, handmade |
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/StrokeDraw.gif" alt="StrokeDraw" width="360"><br><b><code>StrokeDraw</code></b> · elegan, artistik<br><sub>Garis tepi tergambar, lalu terisi warna</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/MaskReveal.gif" alt="MaskReveal" width="360"><br><b><code>MaskReveal</code></b> · premium, korporat<br><sub>Ikon terbuka lewat lingkaran, huruf naik dari balik garis</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/PieceByPiece.gif" alt="PieceByPiece" width="360"><br><b><code>PieceByPiece</code></b> · energik, ceria<br><sub>Potongan terbang masuk sambil berputar, lalu menyatu</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/Glitch.gif" alt="Glitch" width="360"><br><b><code>Glitch</code></b> · teknologi, gaming<br><sub>Berkedip, terpotong dan RGB split, lalu stabil</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/ParticleAssemble.gif" alt="ParticleAssemble" width="360"><br><b><code>ParticleAssemble</code></b> · futuristik, magis<br><sub>Titik-titik berputar masuk, menempel di garis tepi, lalu terisi</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/SliceReveal.gif" alt="SliceReveal" width="360"><br><b><code>SliceReveal</code></b> · modern, editorial<br><sub>Strip meluncur dari sisi bergantian</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/Spotlight.gif" alt="Spotlight" width="360"><br><b><code>Spotlight</code></b> · sinematik, premium<br><sub>Lampu sorot menyapu logo gelap, lalu menyala penuh</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/DropBounce.gif" alt="DropBounce" width="360"><br><b><code>DropBounce</code></b> · ceria, ramah<br><sub>Potongan jatuh, penyet, lalu memantul sampai diam</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/NeonSign.gif" alt="NeonSign" width="360"><br><b><code>NeonSign</code></b> · retro, nightlife<br><sub>Garis tepi menyala seperti neon dengan kedipan dan cahaya</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/InkBleed.gif" alt="InkBleed" width="360"><br><b><code>InkBleed</code></b> · organik, handmade<br><sub>Tetesan tinta menyebar dengan tepi bergelombang</sub></td>
+  </tr>
+</table>
+
+Tiap pratinjau memakai latar yang paling cocok untuk logonya. Logo SHUKIRO gelap dan merah, jadi paling bagus di latar terang; `Spotlight`, `NeonSign` dan `ParticleAssemble` butuh latar gelap, jadi bagian gelap logo diganti warna krem.
 
 ## Kebutuhan
 - Node.js 18+
@@ -48,6 +71,7 @@ node scripts/render.mjs --preset MaskReveal --preview --lang id
 node scripts/render.mjs --preset MaskReveal                 # MP4 16:9
 node scripts/render.mjs --preset StrokeDraw --aspect 9:16   # Reels / TikTok
 node scripts/render.mjs --preset PieceByPiece --transparent # MOV latar transparan
+node scripts/render.mjs --preset InkBleed --format gif      # GIF teroptimasi (butuh ffmpeg)
 ```
 Untuk kontrol penuh, pakai file config (lihat `examples/` dan `references/config.md`):
 ```bash
@@ -79,3 +103,6 @@ MIT untuk repo ini. **Remotion punya lisensi sendiri**: gratis untuk individu da
 organisasi sampai 3 orang; perusahaan yang lebih besar perlu Company License dari Remotion.
 Lihat [remotion.dev/license](https://remotion.dev/license). Animasikan hanya logo milikmu
 atau yang sudah kamu dapat izin.
+
+Logo SHUKIRO (`assets/`, `examples/shukiro.svg`) adalah identitas proyek ini dan tidak
+termasuk lisensi MIT, yang hanya berlaku untuk kode.

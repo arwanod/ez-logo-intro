@@ -1,9 +1,10 @@
 {
   "preset": "PieceByPiece",
-  "logo": "demo-logo.svg",
+  "logo": "shukiro.svg",
   "aspect": "9:16",
   "durationInSeconds": 4,
-  "background": { "type": "solid", "color": "#111111" },
-  "logoScale": 0.7,
+  "background": { "type": "solid", "color": "#121012" },
+  "recolor": { "#231f20": "#f6f2ea", "#000000": "#f6f2ea" },
+  "logoScale": 0.8,
   "seed": 3
 }

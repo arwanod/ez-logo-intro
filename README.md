@@ -1,6 +1,17 @@
-# EZ Logo Intro
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="SHUKIRO logo, the EZ Logo Intro project logo" width="200">
+  </picture>
+</p>
 
-**English** · [Bahasa Indonesia](README.id.md)
+<h1 align="center">EZ Logo Intro</h1>
+
+<p align="center"><b>English</b> · <a href="README.id.md">Bahasa Indonesia</a></p>
+
+<p align="center">
+  <img src="assets/previews/hero.gif" alt="EZ Logo Intro demo: the SHUKIRO logo animated with the MaskReveal preset" width="720">
+</p>
 
 An Agent Skill and Node scripts that turn a logo into a short motion-graphic intro for
 video. The output is MP4, WebM, GIF, or MOV with transparency. It runs on
@@ -13,18 +24,30 @@ untuk intro Reels"*. You can also run the scripts yourself.
 
 ## Presets
 
-| Preset | What happens | Mood |
-|---|---|---|
-| `StrokeDraw` | outlines draw themselves, then fill with color | elegant, crafted |
-| `MaskReveal` | icon opens through an iris, letters rise from behind a line, light sweep | premium, corporate |
-| `PieceByPiece` | shapes fly in, spinning, and snap together | energetic, playful |
-| `Glitch` | flicker, torn slices and RGB split, then it stabilizes | techy, gaming, streetwear |
-| `ParticleAssemble` | dots swirl in, settle on the outline, then the fill appears | futuristic, magical |
-| `SliceReveal` | logo cut into strips sliding in from alternating sides | modern, bold, editorial |
-| `Spotlight` | a searchlight sweeps over the dark logo, then the lights come up | cinematic, premium |
-| `DropBounce` | pieces drop in, squash and bounce to rest | playful, friendly |
-| `NeonSign` | outlines ignite like neon tubes with flicker and glow | retro, nightlife |
-| `InkBleed` | ink blots spread with ragged edges to form each shape | organic, handmade |
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/StrokeDraw.gif" alt="StrokeDraw" width="360"><br><b><code>StrokeDraw</code></b> · elegant, crafted<br><sub>Outlines draw themselves, then fill with color</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/MaskReveal.gif" alt="MaskReveal" width="360"><br><b><code>MaskReveal</code></b> · premium, corporate<br><sub>Icon opens through an iris, letters rise from behind a line</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/PieceByPiece.gif" alt="PieceByPiece" width="360"><br><b><code>PieceByPiece</code></b> · energetic, playful<br><sub>Shapes fly in, spinning, and snap together</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/Glitch.gif" alt="Glitch" width="360"><br><b><code>Glitch</code></b> · techy, gaming<br><sub>Flicker, torn slices and RGB split, then it stabilizes</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/ParticleAssemble.gif" alt="ParticleAssemble" width="360"><br><b><code>ParticleAssemble</code></b> · futuristic, magical<br><sub>Dots swirl in, settle on the outline, then fill</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/SliceReveal.gif" alt="SliceReveal" width="360"><br><b><code>SliceReveal</code></b> · modern, editorial<br><sub>Strips slide in from alternating sides</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/Spotlight.gif" alt="Spotlight" width="360"><br><b><code>Spotlight</code></b> · cinematic, premium<br><sub>A searchlight sweeps over the dark logo, then lights up</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/DropBounce.gif" alt="DropBounce" width="360"><br><b><code>DropBounce</code></b> · playful, friendly<br><sub>Pieces drop, squash and bounce to rest</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/previews/NeonSign.gif" alt="NeonSign" width="360"><br><b><code>NeonSign</code></b> · retro, nightlife<br><sub>Outlines ignite like neon tubes with flicker and glow</sub></td>
+    <td align="center" width="50%"><img src="assets/previews/InkBleed.gif" alt="InkBleed" width="360"><br><b><code>InkBleed</code></b> · organic, handmade<br><sub>Ink blots spread with ragged edges to form each shape</sub></td>
+  </tr>
+</table>
+
+Each preview uses the background that suits the logo best. The SHUKIRO logo is dark and red, so it sits on light paper; `Spotlight`, `NeonSign` and `ParticleAssemble` need a dark background, where the dark parts are recolored to cream.
 
 ## Requirements
 - Node.js 18+
@@ -48,6 +71,7 @@ node scripts/render.mjs --preset MaskReveal --preview
 node scripts/render.mjs --preset MaskReveal                 # MP4 16:9
 node scripts/render.mjs --preset StrokeDraw --aspect 9:16   # Reels / TikTok
 node scripts/render.mjs --preset PieceByPiece --transparent # MOV with alpha
+node scripts/render.mjs --preset InkBleed --format gif      # optimized GIF (needs ffmpeg)
 ```
 For full control, use a config file (see `examples/` and `references/config.md`):
 ```bash
@@ -78,7 +102,8 @@ references/           presets, config keys, motion principles, logo prep, glossa
 scripts/              prepare_logo · analyze_logo · render · vectorize.sh · lib/
 src/                  Remotion project (Root.tsx, presets/, lib/)
 public/               prepared logo.json, fonts and audio for taglines/music
-examples/             demo logo + example configs
+examples/             SHUKIRO logo (shukiro.svg) + example configs
+assets/               project logo (light/dark) and the README preview GIFs
 ```
 
 ## Adding a preset
@@ -90,3 +115,6 @@ MIT for this repository. **Remotion has its own license**: free for individuals 
 organizations of up to 3 people; larger companies need a Remotion Company License. See
 [remotion.dev/license](https://remotion.dev/license). Only animate logos you own or have
 permission to use.
+
+The SHUKIRO logo (`assets/`, `examples/shukiro.svg`) is the identity of this project and is
+not covered by the MIT license, which applies to the code.

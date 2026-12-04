@@ -1,0 +1,9 @@
+{
+  "preset": "NeonSign",
+  "logo": "shukiro.svg",
+  "aspect": "16:9",
+  "durationInSeconds": 5,
+  "background": { "type": "radial", "color": "#0d0b0d", "color2": "#241c21" },
+  "recolor": { "#231f20": "#f6f2ea", "#000000": "#f6f2ea" },
+  "logoScale": 0.7
+}
