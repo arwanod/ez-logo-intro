@@ -31,6 +31,8 @@ export function recommend(m, bg) {
     PieceByPiece: n < 3 ? 0.2 : 0.6 + (hasIcon ? 0.15 : 0) + (n >= 6 && n <= 120 ? 0.15 : -0.1),
     Glitch: 0.6 + (m.colors.some((c) => c.share > 0.1 && saturation(c.hex) > 0.5) ? 0.1 : 0) + (n > 150 ? -0.2 : 0),
     ParticleAssemble: 0.55 + (n <= 150 ? 0.1 : -0.15) + (background.mode === 'dark' ? 0.1 : 0),
+    Spotlight: 0.6 + (n <= 200 ? 0.1 : -0.1) + (background.mode === 'dark' ? 0.15 : 0),
+    DropBounce: n < 3 ? 0.2 : 0.55 + (n >= 4 && n <= 100 ? 0.15 : -0.1) + (m.layout.clusters.length > 1 ? 0.05 : 0),
     SliceReveal: 0.7 + (m.layout.clusters.length > 1 ? 0.1 : 0) + (n > 250 ? -0.1 : 0),
   };
   const presets = Object.entries(fit).map(([k, v]) => ({ preset: k, score: +Math.min(1, v).toFixed(2) })).sort((a, b) => b.score - a.score);

@@ -21,6 +21,8 @@ untuk intro Reels"*. You can also run the scripts yourself.
 | `Glitch` | flicker, torn slices and RGB split, then it stabilizes | techy, gaming, streetwear |
 | `ParticleAssemble` | dots swirl in, settle on the outline, then the fill appears | futuristic, magical |
 | `SliceReveal` | logo cut into strips sliding in from alternating sides | modern, bold, editorial |
+| `Spotlight` | a searchlight sweeps over the dark logo, then the lights come up | cinematic, premium |
+| `DropBounce` | pieces drop in, squash and bounce to rest | playful, friendly |
 
 ## Requirements
 - Node.js 18+

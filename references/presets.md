@@ -15,6 +15,8 @@ group they go left to right, and icon pieces go largest first. The order comes f
 | **Glitch** | Pieces flicker on, the picture tears into shifted slices with a cyan/magenta RGB split, then stabilizes. One last short burst before the light sweep | techy, edgy, digital | teknologi, edgy, digital | gaming, streaming, tech, music, streetwear, esports | restaurants, weddings, kids, anything gentle or formal |
 | **ParticleAssemble** | Dots swirl in from around the logo, settle on every outline, then the solid fill fades in and the dots melt away | futuristic, magical, dreamy | futuristik, magis, impian | tech, AI, beauty/luxury with a dark background, event reveals | very busy logos (dots become noise); light backgrounds with pale logos |
 | **SliceReveal** | Logo is cut into 6–10 horizontal strips that slide in from alternating sides and lock into one clean logo | modern, bold, editorial | modern, tegas, editorial | agencies, fashion, media, sport, lockups with a wide wordmark | very thin or delicate script logos (strips cut through hairlines) |
+| **Spotlight** | The logo waits dimly in the dark; a soft searchlight sweeps across and reveals it, then the lights come up | cinematic, premium, dramatic | sinematik, premium, dramatis | restaurants, hotels, film/photography, luxury; use a dark background | bright/white backgrounds (the "dark" effect disappears) |
+| **DropBounce** | Pieces drop from above, squash on impact and bounce to rest. Icon first, then letters | playful, friendly, fun | ceria, ramah, seru | food, kids, community, apps, retail | formal/corporate, delicate script logos |
 | **PieceByPiece** | Every separate shape flies in, spinning, and snaps together with a springy overshoot and a small "thump" | energetic, playful, bold, techy | energik, ceria, seru, dinamis, gaming | logos with 4–120 separate shapes, kids, sports, gaming, events, YouTube | single-shape logos; very formal brands |
 
 ## Choosing quickly
@@ -28,6 +30,6 @@ group they go left to right, and icon pieces go largest first. The order comes f
   very light logos.
 - `accent` (StrokeDraw line color, MaskReveal ring and underline): defaults to the logo's
   most saturated color.
-- `seed` (PieceByPiece, Glitch, ParticleAssemble): changes the random motion; try 2–3 seeds if it feels
+- `seed` (PieceByPiece, Glitch, ParticleAssemble, DropBounce): changes the random motion; try 2–3 seeds if it feels
   clumsy.
 - `speed` (all): 0.7–1.4 is the useful range.

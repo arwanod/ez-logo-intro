@@ -23,7 +23,7 @@ const args = process.argv.slice(2);
 const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
 const flag = (k) => args.includes(k);
 
-const PRESETS = ['StrokeDraw', 'MaskReveal', 'PieceByPiece', 'Glitch', 'ParticleAssemble', 'SliceReveal'];
+const PRESETS = ['StrokeDraw', 'MaskReveal', 'PieceByPiece', 'Glitch', 'ParticleAssemble', 'SliceReveal', 'Spotlight', 'DropBounce'];
 const ASPECTS = { '16:9': [1920, 1080], '9:16': [1080, 1920], '1:1': [1080, 1080], '4:5': [1080, 1350], '4k': [3840, 2160] };
 
 // ---------- load config ----------

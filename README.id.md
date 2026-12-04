@@ -21,6 +21,8 @@ Bahasa Indonesia atau Inggris, misalnya *"bikin animasi logo untuk intro Reels"*
 | `Glitch` | berkedip, terpotong-potong dan RGB split, lalu stabil | teknologi, gaming, streetwear |
 | `ParticleAssemble` | titik-titik berputar masuk, menempel di garis tepi, lalu terisi warna | futuristik, magis |
 | `SliceReveal` | logo terpotong jadi strip yang meluncur dari sisi bergantian | modern, tegas, editorial |
+| `Spotlight` | lampu sorot menyapu logo yang gelap, lalu lampu menyala penuh | sinematik, premium |
+| `DropBounce` | potongan jatuh, penyet sedikit, lalu memantul sampai diam | ceria, ramah |
 
 ## Kebutuhan
 - Node.js 18+

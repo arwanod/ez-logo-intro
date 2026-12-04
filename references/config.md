@@ -4,7 +4,7 @@ Paths in a config are relative to the config file. CLI flags override config val
 
 | Key | Type / values | Default | Notes |
 |---|---|---|---|
-| `preset` | `StrokeDraw` \| `MaskReveal` \| `PieceByPiece` \| `Glitch` \| `ParticleAssemble` \| `SliceReveal` | `StrokeDraw` | CLI `--preset` |
+| `preset` | `StrokeDraw` \| `MaskReveal` \| `PieceByPiece` \| `Glitch` \| `ParticleAssemble` \| `SliceReveal` \| `Spotlight` \| `DropBounce` | `StrokeDraw` | CLI `--preset` |
 | `logo` | path to `logo.json` (from prepare) **or** `.svg` | `public/logo.json` | An SVG is prepared on the fly. CLI `--logo` |
 | `split` | boolean | `true` | Only for on-the-fly SVG. `false` = one piece per original path |
 | `aspect` | `16:9` \| `9:16` \| `1:1` \| `4:5` \| `4k` | `16:9` | CLI `--aspect` |

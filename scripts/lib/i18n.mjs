@@ -69,6 +69,8 @@ const M = {
       Glitch: 'flicker + RGB split that stabilizes — techy, gaming, streetwear',
       ParticleAssemble: 'dots swirl in and form the logo — futuristic, magical, works best on dark backgrounds',
       SliceReveal: 'logo cut into strips that slide in from alternating sides — modern, bold, editorial',
+      Spotlight: 'a searchlight sweeps over the logo and reveals it, then the lights come up — cinematic, premium, best on dark',
+      DropBounce: 'pieces drop in, squash and bounce to rest — playful, friendly, food/kids/community',
     },
     id: {
       StrokeDraw: 'garis tepi tergambar lalu terisi warna — elegan, cocok untuk hampir semua logo',
@@ -77,6 +79,8 @@ const M = {
       Glitch: 'berkedip + RGB split lalu stabil — kesan teknologi, gaming, streetwear',
       ParticleAssemble: 'titik-titik berputar masuk membentuk logo — futuristik, magis, paling bagus di latar gelap',
       SliceReveal: 'logo terpotong jadi strip yang meluncur dari sisi bergantian — modern, tegas, editorial',
+      Spotlight: 'lampu sorot menyapu dan menyingkap logo, lalu lampu menyala penuh — sinematik, premium, paling bagus di latar gelap',
+      DropBounce: 'potongan jatuh, penyet sedikit, lalu memantul sampai diam — ceria, ramah, cocok untuk makanan/anak/komunitas',
     },
   },
   rendering: { en: 'Rendering', id: 'Me-render' },
