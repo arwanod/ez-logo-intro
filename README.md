@@ -1,4 +1,4 @@
-# Logo Intro Animator
+# EZ Logo Intro
 
 **English** · [Bahasa Indonesia](README.id.md)
 
@@ -27,8 +27,8 @@ untuk intro Reels"*. You can also run the scripts yourself.
 
 ## Quick start
 ```bash
-git clone https://github.com/<you>/logo-intro-animator.git
-cd logo-intro-animator
+git clone https://github.com/arwanod/ez-logo-intro.git
+cd ez-logo-intro
 npm install
 
 # 1. prepare your logo (SVG, text converted to outlines)
@@ -50,7 +50,7 @@ Live preview while you edit: `npm run studio`.
 
 ## Using it as a skill
 Copy or clone this folder into your agent's skills directory (for Claude Code:
-`~/.claude/skills/logo-intro-animator/`), or upload it as a skill in Claude. The agent reads
+`~/.claude/skills/ez-logo-intro/`), or upload it as a skill in Claude. The agent reads
 `SKILL.md` and runs the workflow: prepare → choose → preview → check → render.
 
 ## How it works

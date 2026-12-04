@@ -1,4 +1,4 @@
-# Logo Intro Animator
+# EZ Logo Intro
 
 [English](README.md) · **Bahasa Indonesia**
 
@@ -27,8 +27,8 @@ Bahasa Indonesia atau Inggris, misalnya *"bikin animasi logo untuk intro Reels"*
 
 ## Mulai cepat
 ```bash
-git clone https://github.com/<kamu>/logo-intro-animator.git
-cd logo-intro-animator
+git clone https://github.com/arwanod/ez-logo-intro.git
+cd ez-logo-intro
 npm install
 
 # 1. siapkan logo (SVG, teks sudah di-outline)
@@ -53,7 +53,7 @@ sistem.
 
 ## Dipakai sebagai skill
 Salin atau clone folder ini ke folder skill agent kamu (untuk Claude Code:
-`~/.claude/skills/logo-intro-animator/`), atau unggah sebagai skill di Claude. Agent akan
+`~/.claude/skills/ez-logo-intro/`), atau unggah sebagai skill di Claude. Agent akan
 membaca `SKILL.md` lalu menjalankan alurnya: siapkan → pilih → pratinjau → cek → render.
 
 ## Cara kerja
