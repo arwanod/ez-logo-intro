@@ -6,11 +6,17 @@ import { fileURLToPath } from 'node:url';
 import { svgToManifest, contrast, luminance } from './lib/svg.mjs';
 import { detectLang, t } from './lib/i18n.mjs';
 
+// near-neutral = low saturation (greys, black, charcoal) — brand colors like red stay untouched
+const isNeutral = (hex) => {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+  return Math.max(r, g, b) - Math.min(r, g, b) < 0.15;
+};
+
 export function recommend(m, bg) {
   const darkShare = m.colors.filter((c) => c.luminance < 0.18).reduce((a, c) => a + c.share, 0);
   const lightShare = m.colors.filter((c) => c.luminance > 0.7).reduce((a, c) => a + c.share, 0);
   let background;
-  if (darkShare >= 0.4) background = { mode: 'light', color: '#F6F2EA', recolorForDark: Object.fromEntries(m.colors.filter((c) => c.luminance < 0.18).map((c) => [c.hex, '#F6F2EA'])) };
+  if (darkShare >= 0.4) background = { mode: 'light', color: '#F6F2EA', recolorForDark: Object.fromEntries(m.colors.filter((c) => c.luminance < 0.18 && isNeutral(c.hex)).map((c) => [c.hex, '#F6F2EA'])) };
   else if (lightShare >= 0.4) background = { mode: 'dark', color: '#111111' };
   else background = { mode: 'either', color: '#111111' };
 
